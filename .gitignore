@@ -1,4 +1,6 @@
 .env
 .json
 .jsonl
+.parquet
+.db
 __pycache__/
